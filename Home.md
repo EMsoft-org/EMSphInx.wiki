@@ -1,3 +1,5 @@
-![256x256-logo.jpg](256x256-logo.jpg)
+![EMSphInxlogo.jpg](tutorial_images/sphinx.ico)
 
-#Welcome to the EMSphInx wiki!
+# Welcome to the EMSphInx wiki!
+
+

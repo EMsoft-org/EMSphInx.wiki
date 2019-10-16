@@ -3,13 +3,7 @@
 **Information for Users**
 
 * [[About Spherical Indexing]]
-* [[Preparing the Input Parameters]]
-* [[Program Input Parameters]]
-* [[EMSphInx Wizard]]
-
-**Complete Examples**
-
-1. [[EBSD Example]]
+* [[EMSphInxEBSD Wizard]]
 
 
 **Installation Information**
