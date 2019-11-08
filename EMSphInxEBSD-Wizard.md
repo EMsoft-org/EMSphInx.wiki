@@ -14,7 +14,7 @@ Any error messages are displayed in the status bar (bottom left)
 
 ##Experimental Pattern Selection
 
-![PatternLoadInfo.png](tutorial_images/PatternLoadInfo.png)
+![PatternLoadInfo.png](documentation/images/emsphinxebsd/pat_sel.png)
 
   1. Load a pattern file with the "..."" button); the pattern dimensions, pixel type, and number of patterns will be displayed in the *Pattern Info* box. Additional scan information will be loaded if the pattern file is
     * an HDF5 file with an EBSD scan (standard across vendors)
@@ -31,7 +31,7 @@ Any error messages are displayed in the status bar (bottom left)
      * 1 - regular (not adaptive) histogram equalization
      * >1 - number of AHE tiles
 
-![PatternLoadProc.png](tutorial_images/PatternLoadProc.png)
+![PatternLoadProc.png](documentation/images/emsphinxebsd/pat_proc.png)
 
 
 
@@ -40,7 +40,7 @@ Any error messages are displayed in the status bar (bottom left)
    
 Patterns to be indexed are shown in the top half with available patterns in the bottom half. Double click master patterns to move them between the 2 boxes (or [un]tick the checkbox on OS X and Linux) Use the up/down arrows to re-order patterns for multi phase indexing (choose phase 0, 1, 2, ...). The file browse button (center right) adds individual master patterns to the indexing list and the folder browse button (bottom right) adds all master pattern files in the selected directory (recursively) to the library. Use the delete button (bottom left) to remove patterns from the library and the search button (bottom left) to filter the library display. The search bar filters files using the file name (full path, case insensitive).
 
-![MasterPatternFilt.png](tutorial_images/MasterPatternFilt.png)
+![MasterPatternFilt.png](documentation/images/emsphinxebsd/mp_sel.png)
 
 
 ## Detector Geometry
@@ -57,7 +57,7 @@ Patterns to be indexed are shown in the top half with available patterns in the 
   1. Specify the scan and pixel width/height (or verify values loaded from a scan file).
   2. Optionally select a region of interest using the *Select ROI...* button. The image used for selection is determined by the drop down menu.
 
-![roi.png](tutorial_images/roi.png)
+![roi.png](documentation/images/emsphinxebsd/roi_sel.png)
 
 ## Indexing Parameters
 
@@ -69,7 +69,7 @@ Patterns to be indexed are shown in the top half with available patterns in the 
     * IPF Map - {0,0,1} reference direction (optional)
     * CI Map - cross correlation map (optional)
 
-![IndexParams.png](tutorial_images/IndexParams.png)
+![IndexParams.png](documentation/images/emsphinxebsd/idx_param.png)
 
 ## Summary Panel
 
@@ -80,14 +80,14 @@ Patterns to be indexed are shown in the top half with available patterns in the 
     * Export Namelist - generate a namelist file to use with the command line program
     * Cancel - return to summary panel
 
-![SummaryPanel.png](tutorial_images/SummaryPanel.png)
+![SummaryPanel.png](documentation/images/emsphinxebsd/summary.png)
 
 
 ## Indexing View:
 
 * Parameters can be edited while not indexing (but are not validated)
 
-![IndexingView](tutorial_images/IndexingView.png)
+![IndexingView](documentation/images/emsphinxebsd/main_win.png)
 
 
 Reasonable selections to walk through the hikari dataset:
@@ -104,5 +104,3 @@ Reasonable selections to walk through the hikari dataset:
 
 * bandwidth 53
 * refine
-
-![ipf.png](tutorial_images/ipf.png)
